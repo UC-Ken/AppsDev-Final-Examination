@@ -1,0 +1,14 @@
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\bin\Debug\net10.0\VehicleServiceRecord.exe
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\bin\Debug\net10.0\VehicleServiceRecord.deps.json
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\bin\Debug\net10.0\VehicleServiceRecord.runtimeconfig.json
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\bin\Debug\net10.0\VehicleServiceRecord.dll
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\bin\Debug\net10.0\VehicleServiceRecord.pdb
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.AssemblyInfo.cs
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.dll
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\refint\VehicleServiceRecord.dll
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.pdb
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\VehicleServiceRecord.genruntimeconfig.cache
+C:\Users\user\Downloads\AppsDev\VehicleServiceRecord\obj\Debug\net10.0\ref\VehicleServiceRecord.dll
